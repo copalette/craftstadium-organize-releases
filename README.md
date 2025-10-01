@@ -49,8 +49,8 @@ CraftStadium主催者向け機能のリリースノートと機能改善リク�
 
 ## 📮 お問い合わせ
 
-- 緊急の問題: support@craftstadium.com
-- 一般的な質問: [Discord](https://discord.gg/craftstadium)
+- 緊急の問題: craftstadium@copalette.app
+- 一般的な質問: [Discord](https://discord.gg/rCmmzApK36)
 
 ---
 
